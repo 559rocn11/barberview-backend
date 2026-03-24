@@ -1,0 +1,7 @@
+flask==3.1.0
+opencv-python-headless==4.10.0.84
+Pillow==11.0.0
+numpy==2.1.0
+scipy==1.14.1
+scikit-image==0.24.0
+gunicorn==23.0.0
